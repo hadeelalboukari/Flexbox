@@ -1,0 +1,101 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-start;   
+    align-items: center;          
+    gap: 50px;                    
+    width: 100vw;
+    height: 50px;
+    background-color: #022e4d73;
+}
+
+.hi{
+    font-weight: bold;
+    font-size: 30px;
+   color: #042a64;
+    position: relative;
+    left: 27%;
+}
+button {
+    border: 1px solid  black;
+    border-radius: 5px;
+    padding: 5px 15px;
+    position: relative;
+    left: 45%;
+     font-size: 16px;
+    background: transparent;
+    color: #042a64;
+}
+body{
+    background-color: #a5bff8b2;
+    position:absolute;
+}
+#one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.div1{
+    text-align: center;
+    position: relative;
+    top: 30%;
+    padding-top: 30px;
+}
+#tow{
+    background-color: #012c6dfa;
+    width: 100vw;
+    height: 47.5vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding-top: 0px;
+   gap: 7px;
+   position: relative;
+}
+.Aligent  {
+    width: 250PX;
+    height: 140PX;
+    background-color: #BBE0EF;
+    border-radius: 13px;
+    text-align: center;
+    color: #001BB7;
+     font-size: 24px;
+     font-weight: bolder;
+     position: relative;
+     top: -75px;
+}
+.Tricky {
+width: 250PX;
+height: 140PX;
+background-color: #BBE0EF;
+border-radius: 13px;
+ text-align: center;
+ color: #001BB7;
+ font-size: 24px;
+ font-weight: bolder;
+ position: relative;
+     top: -75px;
+}
+.Responsive {
+    width: 250PX;
+    height: 140PX;
+    background-color: #BBE0EF;
+    text-align: center;
+    border-radius: 13px;
+    color: #001BB7;
+    font-size: 24px;
+    font-weight: bolder;
+    position: relative;
+     top: -75px;
+}
+p{
+    color: black;
+    font-size:14px;
+    font-weight: lighter;
+    line-height: 16px;
+}
